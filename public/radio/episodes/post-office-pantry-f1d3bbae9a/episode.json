@@ -1,0 +1,109 @@
+{
+  "id": "post-office-pantry-f1d3bbae9a",
+  "postId": "post-office-pantry",
+  "postTitle": "탕비실 커피머신 청소랑 컵 설거지... 막내 신입이 도맡아야 하나요? ☕",
+  "title": "탕비실 뒷정리, 막내 당번인가요?",
+  "lines": [
+    {
+      "speaker": "senior",
+      "segment": "opening",
+      "line": "청취자 여러분, 오늘 하루도 수고 많으셨습니다. 오피스 라디오 문을 열어볼게요.",
+      "start": 0,
+      "duration": 5.380000000000001
+    },
+    {
+      "speaker": "junior",
+      "segment": "opening",
+      "line": "안녕하세요, 3개월 차 새봄입니다! 오늘은 탕비실 뒷정리 때문에 눈치 보이는 신입분의 사연이에요.",
+      "start": 5.380000000000001,
+      "duration": 8
+    },
+    {
+      "speaker": "junior",
+      "segment": "story",
+      "line": "탕비실 커피머신에 찌꺼기 경고등이 켜지거나 개수대에 컵이 쌓여 있으면 너무 고민돼요. 선배들은 그냥 지나치시는데, 항상 제일 막내인 제가 치워야 하는 건지 눈치가 보입니다. 제가 다 안 치우면 안 될 것 같고, 탕비실 전담 당번이 될까 봐 두려워요.",
+      "start": 13.38,
+      "duration": 20.68
+    },
+    {
+      "speaker": "senior",
+      "segment": "talk",
+      "line": "제일 막내라는 이유로 공용 공간 정리를 혼자 떠안아야 하나 눈치 보인다는 말, 참 안타깝네요.",
+      "start": 34.06,
+      "duration": 7.209999999999994
+    },
+    {
+      "speaker": "junior",
+      "segment": "talk",
+      "line": "맞아요, 가만히 있자니 불편하고 매번 치우자니 내가 담당자가 되는 것 같아 난감할 때가 많죠.",
+      "start": 41.269999999999996,
+      "duration": 10.370000000000005
+    },
+    {
+      "speaker": "senior",
+      "segment": "tip",
+      "line": "총무팀 선배님이 조언을 주셨는데요, 신입사원이라고 해서 탕비실을 전담할 의무는 전혀 없다고 해요.",
+      "caption": "신입의 탕비실 전담 의무는 없다",
+      "basis": "[선배] 총무팀선배",
+      "start": 51.64,
+      "duration": 4.75
+    },
+    {
+      "speaker": "junior",
+      "segment": "tip",
+      "line": "그렇다면 선배들이 남겨둔 컵이나 찌꺼기 통은 어떻게 대처하는 게 좋을까요?",
+      "start": 56.39,
+      "duration": 5.829999999999998
+    },
+    {
+      "speaker": "senior",
+      "segment": "tip",
+      "line": "본인이 마신 컵을 바로 헹구고 본인이 커피를 뽑을 때 찬 찌꺼기만 비우는 '본인 사용, 본인 정리' 원칙만 지키시면 충분합니다.",
+      "caption": "본인 사용, 본인 정리 원칙 지키기",
+      "basis": "[선배] 총무팀선배",
+      "start": 62.22,
+      "duration": 9.629999999999995
+    },
+    {
+      "speaker": "senior",
+      "segment": "practice",
+      "line": "선배가 쌓아둔 설거지까지 도맡지 말고, 동료들과 정리 룰을 나눌 땐 이렇게 가볍게 말해보세요.",
+      "caption": "공용 공간 정리 대화법",
+      "start": 71.85,
+      "duration": 7.25
+    },
+    {
+      "speaker": "junior",
+      "segment": "practice",
+      "line": "\"커피 찌꺼기 통이 꽉 차서 제가 비워뒀으니, 다음 분도 편하게 이용하세요!\"",
+      "caption": "따라 해보기: 편하게 이용하세요!",
+      "start": 79.1,
+      "duration": 5.5800000000000125
+    },
+    {
+      "speaker": "senior",
+      "segment": "closing",
+      "line": "혼자 모든 짐을 떠안지 말고, 기본 매너만 똑 부러지게 지켜나가시길 응원합니다.",
+      "start": 84.68,
+      "duration": 5.97999999999999
+    },
+    {
+      "speaker": "junior",
+      "segment": "closing",
+      "line": "오피스 라디오는 내일도 알찬 사연으로 돌아올게요. 여러분, 편안한 저녁 보내세요!",
+      "start": 90.66,
+      "duration": 6.939999999999998
+    }
+  ],
+  "practice_line": "커피 찌꺼기 통이 꽉 차서 제가 비워뒀으니, 다음 분도 편하게 이용하세요!",
+  "sources": [
+    "[선배] 총무팀선배"
+  ],
+  "safety_flag": false,
+  "totalDuration": 97.6,
+  "audioUrl": "/radio/episodes/post-office-pantry-f1d3bbae9a/episode.wav",
+  "hasAudio": true,
+  "alignMethod": "speaker",
+  "voiceModel": "gemini-3.8-flash-tts",
+  "createdAt": "2026-10-15T01:15:09.075Z"
+}

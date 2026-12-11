@@ -1,0 +1,108 @@
+{
+  "id": "post-process-rule-505218f9c6",
+  "postId": "post-process-rule",
+  "postTitle": "동시에 업무가 3개 쏟아졌을 때, 어떤 기준으로 처리 순서를 정하나요? 📊",
+  "title": "업무가 쏟아질 때 우선순위 정하는 법",
+  "lines": [
+    {
+      "speaker": "senior",
+      "segment": "opening",
+      "line": "안녕하세요, 직장인들의 든든한 쉼터 오피스 라디오의 하루입니다.",
+      "start": 0,
+      "duration": 3.99
+    },
+    {
+      "speaker": "junior",
+      "segment": "opening",
+      "line": "안녕하세요, 새봄입니다! 오늘은 업무가 폭탄처럼 한꺼번에 쏟아져 멘붕이 온 신입사원의 사연이에요.",
+      "start": 3.99,
+      "duration": 7.479999999999999
+    },
+    {
+      "speaker": "junior",
+      "segment": "story",
+      "line": "사수님의 주간 데이터 취합, 팀장님의 회의록 작성, 옆 부서 요청 자료까지 세 가지 일이 동시에 떨어졌어요. 다들 급하다고 하시는데 제 마음대로 순서를 정해서 처리해도 될까요? 일 잘한다는 소리를 듣는 업무 처리 원칙이 궁금합니다.",
+      "start": 11.469999999999999,
+      "duration": 17.53
+    },
+    {
+      "speaker": "senior",
+      "segment": "talk",
+      "line": "신입 때 누구나 겪는 아찔한 순간이죠. 한꺼번에 닥치면 머릿속이 새하얘집니다.",
+      "start": 29,
+      "duration": 5.969999999999999
+    },
+    {
+      "speaker": "junior",
+      "segment": "talk",
+      "line": "맞아요. '셋 다 급하다는데 내 마음대로 정해도 될까?' 하는 고민에 온종일 손에 일이 안 잡히더라고요.",
+      "start": 34.97,
+      "duration": 7.740000000000002
+    },
+    {
+      "speaker": "senior",
+      "segment": "tip",
+      "line": "한 과장급 선배님이 명쾌한 1원칙을 주셨어요. 상사의 상사 업무, 마감 시한이 정해진 업무, 타 부서 지원 업무 순서로 먼저 배치해 보세요.",
+      "caption": "상사의 상사 업무 > 마감 시한 > 타 부서 지원",
+      "basis": "[선배] 업무프로과장의 조언",
+      "start": 42.71,
+      "duration": 11.030000000000001
+    },
+    {
+      "speaker": "junior",
+      "segment": "tip",
+      "line": "순서를 세워도 혹시 사수님이 서운해하시거나 다그치실까 봐 걱정되는데, 이럴 땐 어쩌죠?",
+      "start": 53.74,
+      "duration": 6.899999999999999
+    },
+    {
+      "speaker": "senior",
+      "segment": "tip",
+      "line": "혼자 결정하지 마시고, 내 판단을 곁들여 사수에게 확인받는 것이 가장 확실합니다.",
+      "caption": "사수에게 내 판단과 계획을 먼저 공유하기",
+      "basis": "[선배] 업무프로과장의 조언",
+      "start": 60.64,
+      "duration": 5.790000000000006
+    },
+    {
+      "speaker": "senior",
+      "segment": "practice",
+      "line": "이렇게 직접 말해보세요. \"사수님, 마감이 빠른 회의록을 먼저 끝내고 데이터 취합을 진행해도 괜찮을까요?\"",
+      "caption": "업무 우선순위 확인 질문",
+      "start": 66.43,
+      "duration": 7.829999999999984
+    },
+    {
+      "speaker": "junior",
+      "segment": "practice",
+      "line": "\"사수님, 마감이 빠른 회의록을 먼저 끝내고 데이터 취합을 진행해도 괜찮을까요?\" 계획을 먼저 말하니 훨씬 프로다워 보여요.",
+      "start": 74.25999999999999,
+      "duration": 9.420000000000016
+    },
+    {
+      "speaker": "senior",
+      "segment": "closing",
+      "line": "스스로 세운 기준을 공유하고 묻는 태도가 바로 일 잘하는 신입의 비결입니다.",
+      "start": 83.68,
+      "duration": 5.959999999999994
+    },
+    {
+      "speaker": "junior",
+      "segment": "closing",
+      "line": "오피스 라디오는 내일도 여러분의 칼퇴를 응원하러 올게요, 모두 힘내세요!",
+      "start": 89.64,
+      "duration": 5.280000000000001
+    }
+  ],
+  "practice_line": "사수님, 마감이 빠른 회의록을 먼저 끝내고 데이터 취합을 진행해도 괜찮을까요?",
+  "sources": [
+    "[선배] 업무프로과장의 조언"
+  ],
+  "safety_flag": false,
+  "totalDuration": 94.92,
+  "audioUrl": "/radio/episodes/post-process-rule-505218f9c6/episode.wav",
+  "hasAudio": true,
+  "alignMethod": "speaker",
+  "voiceModel": "gemini-3.8-flash-tts",
+  "createdAt": "2026-10-15T01:05:39.890Z"
+}

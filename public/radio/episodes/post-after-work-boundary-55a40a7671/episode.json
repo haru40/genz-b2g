@@ -1,0 +1,105 @@
+{
+  "id": "post-after-work-boundary-55a40a7671",
+  "postId": "post-after-work-boundary",
+  "postTitle": "퇴근 후 사수 카톡이나 주말 회식 번개... 어디까지 받아줘야 하나요? 🍺",
+  "title": "퇴근 후 연락, 어디까지 받아야 할까요?",
+  "lines": [
+    {
+      "speaker": "senior",
+      "segment": "opening",
+      "line": "직장인의 평온한 저녁을 지켜드리는 오피스 라디오, 선배 DJ 하루입니다.",
+      "start": 0,
+      "duration": 5.5
+    },
+    {
+      "speaker": "junior",
+      "segment": "opening",
+      "line": "신입 DJ 새봄입니다! 오늘은 퇴근 후와 주말 연락 때문에 고민인 사연을 준비했어요.",
+      "start": 5.5,
+      "duration": 7.42
+    },
+    {
+      "speaker": "junior",
+      "segment": "story",
+      "line": "밤 9시에 사수님이 릴스 링크를 보내시거나 주말에 급 번개를 부르실 때가 있어요. 친해지고 싶어 그러시는 건 알지만 거절하면 다음 주에 어색할까 봐 억지로 나가곤 합니다. 건강한 적정 거리감을 어떻게 유지해야 할까요?",
+      "caption": "퇴근 후 사수 카톡 고민",
+      "start": 12.92,
+      "duration": 17.58
+    },
+    {
+      "speaker": "junior",
+      "segment": "talk",
+      "line": "사연 속에서 '거절하면 다음 주 월요일에 어색해질까 봐 억지로 나가곤 한다'는 구절이 참 와닿더라고요. 선배님은 주말이나 밤에 연락 오면 어떻게 하세요?",
+      "start": 30.5,
+      "duration": 12.07
+    },
+    {
+      "speaker": "senior",
+      "segment": "talk",
+      "line": "저도 신입 때는 다 맞춰야 하는 줄 알았죠. 하지만 관계를 지키면서도 내 시간을 사수하는 방법이 있답니다.",
+      "start": 42.57,
+      "duration": 8.719999999999999
+    },
+    {
+      "speaker": "senior",
+      "segment": "tip",
+      "line": "오피스상담소장 팀장님이 알려주신 거절의 황금 공식을 써보세요. 감사와 선약 사유, 그리고 다음 기약을 한 문장에 담는 거예요.",
+      "caption": "거절의 황금 공식 적용하기",
+      "basis": "[팀장] 오피스상담소장",
+      "start": 51.29,
+      "duration": 8.869999999999997
+    },
+    {
+      "speaker": "junior",
+      "segment": "tip",
+      "line": "무조건 안 된다고 거절하는 게 아니라, 대안을 함께 말하는 거군요!",
+      "caption": "대안을 제시하는 거절 팁",
+      "basis": "DJ 하루의 경험",
+      "start": 60.16,
+      "duration": 6.570000000000007
+    },
+    {
+      "speaker": "senior",
+      "segment": "tip",
+      "line": "맞아요. '선배님 연락 감사합니다, 다음 주 팀 점심때 제가 커피 살게요'처럼 정중히 거절하면 경계선이 자연스럽게 생깁니다.",
+      "caption": "정중한 거절로 경계선 지키기",
+      "basis": "[팀장] 오피스상담소장",
+      "start": 66.73,
+      "duration": 10.700000000000003
+    },
+    {
+      "speaker": "junior",
+      "segment": "practice",
+      "line": "다 같이 소리 내어 연습해 볼까요? '선배님 연락 감사합니다! 오늘은 선약이 있어 아쉽지만 다음 주에 제가 커피 꼭 살게요!'",
+      "caption": "퇴근 후 거절 화법 연습",
+      "basis": "[팀장] 오피스상담소장",
+      "start": 77.43,
+      "duration": 9.879999999999995
+    },
+    {
+      "speaker": "senior",
+      "segment": "closing",
+      "line": "내 소중한 저녁을 지키는 것도 훌륭한 직장생활의 기술이랍니다. 오피스 라디오는 내일도 여러분과 함께할게요.",
+      "start": 87.31,
+      "duration": 8.310000000000002
+    },
+    {
+      "speaker": "junior",
+      "segment": "closing",
+      "line": "모두 편안하고 든든한 저녁 보내세요. 안녕히 계세요!",
+      "start": 95.62,
+      "duration": 4.219999999999999
+    }
+  ],
+  "practice_line": "선배님 연락 감사합니다! 오늘은 선약이 있어 아쉽지만 다음 주에 제가 커피 꼭 살게요!",
+  "sources": [
+    "[팀장] 오피스상담소장"
+  ],
+  "safety_flag": false,
+  "totalDuration": 99.84,
+  "audioUrl": "/radio/episodes/post-after-work-boundary-55a40a7671/episode.wav",
+  "hasAudio": true,
+  "alignMethod": "speaker",
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "createdAt": "2026-10-15T01:11:27.277Z"
+}

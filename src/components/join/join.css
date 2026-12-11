@@ -1,0 +1,65 @@
+/* 기관 교육생 참여 — 인트로와 같은 바다(abyss)·종이(paper)·리본 팔레트 */
+.jn-root { min-height: 100vh; width: 100%; display: flex; flex-direction: column; background: radial-gradient(120% 90% at 50% 0%, #0d4566 0%, #072436 72%); }
+.jn-wrap { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 40px 16px 56px; }
+.jn-card { width: 100%; max-width: 420px; background: #EBE7E0; color: #2B2519; border-radius: 18px; padding: 26px 24px 28px; box-shadow: 0 24px 60px rgba(0,0,0,.35); display: flex; flex-direction: column; gap: 18px; }
+.jn-brand { display: flex; flex-direction: column; gap: 2px; }
+.jn-k { font-size: 11px; letter-spacing: .4em; color: #5D5442; }
+.jn-t { font-size: 22px; font-weight: 800; color: #15294A; }
+.jn-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; }
+.jn-steps li { padding: 4px 10px; border-radius: 999px; background: rgba(43,37,25,.07); color: #5D5442; }
+.jn-steps li.is-done { background: #DCEAF2; color: #1E5A80; }
+.jn-steps li.is-current { background: #15294A; color: #EFE3C6; font-weight: 600; }
+.jn-body { display: flex; flex-direction: column; gap: 14px; }
+.jn-h { margin: 0; font-size: 24px; font-weight: 800; color: #15294A; }
+.jn-p { margin: 0; font-size: 15px; line-height: 1.6; color: #3E372A; }
+.jn-note { margin: 0; font-size: 13px; line-height: 1.6; color: #5D5442; }
+.jn-label { display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600; }
+.jn-code { font: inherit; font-family: ui-monospace, "IBM Plex Mono", Menlo, monospace !important; font-size: 26px; letter-spacing: .2em; text-align: center; padding: 14px; border: 2px solid #15294A; border-radius: 12px; background: #fff; color: #15294A; }
+.jn-input { font: inherit; font-size: 17px; padding: 12px 14px; border: 1px solid #A69C8A; border-radius: 10px; background: #fff; color: #15294A; width: 100%; box-sizing: border-box; }
+.jn-pin { font-family: ui-monospace, Menlo, monospace !important; letter-spacing: .4em; font-size: 20px; }
+.jn-pinrow { display: flex; gap: 8px; }
+.jn-eye { font: inherit; font-size: 13px; background: #fff; border: 1px solid #A69C8A; border-radius: 10px; padding: 0 12px; cursor: pointer; color: #15294A; }
+.is-invalid { border-color: #B3261E !important; }
+.jn-err { margin: 0; font-size: 13px; line-height: 1.5; color: #B3261E; }
+.jn-primary { display: block; text-align: center; font: inherit; font-size: 16px; font-weight: 700; background: #15294A; color: #EFE3C6; border: 0; border-radius: 14px; padding: 15px; cursor: pointer; text-decoration: none; }
+.jn-primary:disabled { background: #C9C2B5; color: #6B6457; cursor: not-allowed; }
+.jn-primary:focus-visible, .jn-code:focus, .jn-input:focus, .jn-link:focus-visible { outline: 3px solid rgba(70,148,169,.6); outline-offset: 2px; }
+.jn-link { text-align: center; font-size: 14px; color: #1E5A80; }
+.jn-linkbtn { font: inherit; font-size: 14px; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; align-self: flex-start; }
+.jn-org { display: flex; flex-direction: column; gap: 2px; background: #fff; border-radius: 12px; padding: 12px 14px; font-size: 13px; color: #5D5442; }
+.jn-org strong { font-size: 15px; color: #15294A; }
+.jn-box { background: #fff; border-radius: 12px; padding: 12px 14px; font-size: 14px; line-height: 1.6; }
+.jn-box ul { margin: 6px 0 0; padding-left: 18px; list-style: disc; }
+.jn-notes, .jn-demo ul { list-style: disc; } /* Tailwind preflight 가 목록 기호를 없애므로 되살림 */
+.jn-box--see strong { color: #1E5A80; }
+.jn-box--hide strong { color: #8A4A00; }
+.jn-notes { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.7; color: #5D5442; }
+.jn-check { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; cursor: pointer; }
+.jn-check input { width: 18px; height: 18px; accent-color: #15294A; }
+.jn-demo { width: 100%; max-width: 420px; color: #EFE3C6; font-size: 13px; line-height: 1.7; background: rgba(239,227,198,.08); border: 1px solid rgba(239,227,198,.25); border-radius: 12px; padding: 10px 14px; }
+.jn-demo summary { cursor: pointer; font-weight: 600; }
+.jn-demo ul { margin: 8px 0 0; padding-left: 18px; }
+.jn-demo code { font-family: ui-monospace, Menlo, monospace !important; background: rgba(239,227,198,.15); border-radius: 4px; padding: 0 4px; }
+
+/* 인트로 첫 화면 패널 안 (?embed=1, 11-28) — 바다가 비치는 어두운 유리 패널은 인트로가 그리고, 여기서는 배경을 비우고 밝은 글자(리본색)로 */
+.jn-root--embed { min-height: 0; background: transparent; }
+.jn-root--embed .jn-wrap { padding: 0; gap: 16px; }
+.jn-root--embed .jn-card { max-width: none; background: transparent; box-shadow: none; padding: 0; color: #EFE3C6; }
+.jn-root--embed .jn-k { color: rgba(239,227,198,.7); }
+.jn-root--embed .jn-t, .jn-root--embed .jn-h, .jn-root--embed .jn-label, .jn-root--embed .jn-check { color: #EFE3C6; }
+.jn-root--embed .jn-p, .jn-root--embed .jn-note, .jn-root--embed .jn-notes { color: rgba(239,227,198,.86); }
+.jn-root--embed .jn-steps li { background: rgba(239,227,198,.12); color: rgba(239,227,198,.78); }
+.jn-root--embed .jn-steps li.is-done { background: rgba(70,198,207,.2); color: #BFE9EC; }
+.jn-root--embed .jn-steps li.is-current { background: #EFE3C6; color: #15294A; }
+.jn-root--embed .jn-primary { background: #EFE3C6; color: #15294A; }
+.jn-root--embed .jn-primary:disabled { background: rgba(239,227,198,.16); color: rgba(239,227,198,.5); }
+.jn-root--embed .jn-link { color: #A8DDE2; }
+.jn-root--embed .jn-err { color: #FFB4A9; }
+.jn-root--embed .jn-org, .jn-root--embed .jn-box { background: rgba(239,227,198,.1); border: 1px solid rgba(239,227,198,.18); color: rgba(239,227,198,.86); }
+.jn-root--embed .jn-org strong { color: #EFE3C6; }
+.jn-root--embed .jn-box--see strong { color: #A8DDE2; }
+.jn-root--embed .jn-box--hide strong { color: #F3C58A; }
+.jn-root--embed .jn-check input { accent-color: #EFE3C6; }
+.jn-root--embed .jn-demo { max-width: none; }
+/* 패널에서는 입력에 필요한 것만 (11-28 사용자 요청): 브랜드·단계 표시·"개인 학습으로 계속"(패널 ✕ 로 대신)·데모 참여 정보 숨김 */
+.jn-root--embed .jn-brand, .jn-root--embed .jn-steps, .jn-root--embed .jn-link--personal, .jn-root--embed .jn-demo { display: none; }

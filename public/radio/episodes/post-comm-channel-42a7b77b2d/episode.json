@@ -1,0 +1,103 @@
+{
+  "id": "post-comm-channel-42a7b77b2d",
+  "postId": "post-comm-channel",
+  "postTitle": "슬랙 vs 이메일 vs 자리 찾아가기... 연락 채널 기준이 헷갈려요 💬",
+  "title": "오피스라디오: 소통 채널 3원칙",
+  "lines": [
+    {
+      "speaker": "senior",
+      "segment": "opening",
+      "line": "지친 하루에 힘이 되는 음악과 수다, 오피스 라디오 선배 DJ 하루입니다.",
+      "start": 0,
+      "duration": 5.44
+    },
+    {
+      "speaker": "junior",
+      "segment": "opening",
+      "line": "여러분의 직장생활 고민을 시원하게 풀어드릴 신입 DJ 새봄입니다. 오늘은 연락 채널 기준이 헷갈린다는 신입사원의 사연을 준비했어요.",
+      "start": 5.44,
+      "duration": 10.440000000000001
+    },
+    {
+      "speaker": "junior",
+      "segment": "story",
+      "line": "선배님들께 간단한 확인 질문을 드릴 때 슬랙으로 할지, 메일로 할지, 직접 찾아갈지 정말 고민입니다. 바빠 보이실 때 DM을 남기면 방해될까 봐 망설여져요.",
+      "start": 15.88,
+      "duration": 12.35
+    },
+    {
+      "speaker": "senior",
+      "segment": "talk",
+      "line": "사연자분이 '선배 자리로 직접 찾아가서 여쭤봐야 할지 채널 기준이 너무 어렵습니다'라고 하셨죠. 신입사원이라면 누구나 공감할 만한 고민이에요.",
+      "start": 28.23,
+      "duration": 10.16
+    },
+    {
+      "speaker": "junior",
+      "segment": "talk",
+      "line": "맞아요. 메신저 알림이 업무를 방해할까 봐 매번 타이밍을 보게 되더라고요. 올바른 소통 채널 기준이 정말 궁금합니다!",
+      "start": 38.39,
+      "duration": 9.030000000000001
+    },
+    {
+      "speaker": "senior",
+      "segment": "tip",
+      "line": "스마트워크팀장님이 알려주신 '채널 황금 3원칙'을 소개해 드릴게요. 3분 내 단답형 확인이나 일정 조율은 사내 메신저를 이용해 보세요.",
+      "caption": "연락 채널 황금 3원칙",
+      "basis": "[팀장] 스마트워크팀장",
+      "start": 47.42,
+      "duration": 9.769999999999996
+    },
+    {
+      "speaker": "junior",
+      "segment": "tip",
+      "line": "그렇군요! 그럼 증빙이 필요할 때는 메일을 쓰면 되는 거죠?",
+      "caption": "메일과 구두 문의 기준",
+      "basis": "[팀장] 스마트워크팀장",
+      "start": 57.19,
+      "duration": 4.400000000000006
+    },
+    {
+      "speaker": "senior",
+      "segment": "tip",
+      "line": "맞습니다. 증빙 기록이 남아야 하는 공식 요청은 이메일을 쓰고, 즉각적인 의사결정이 필요할 때는 구두로 먼저 물어보세요.",
+      "caption": "상황별 소통 고수 되기",
+      "basis": "[팀장] 스마트워크팀장",
+      "start": 61.59,
+      "duration": 8.240000000000009
+    },
+    {
+      "speaker": "junior",
+      "segment": "practice",
+      "line": "자리로 가기 전에 이렇게 말해볼까요? '선배님, 지금 1분 괜찮으실까요?'",
+      "caption": "구두 문의 시 필수 멘트 연습",
+      "start": 69.83000000000001,
+      "duration": 5.939999999999998
+    },
+    {
+      "speaker": "senior",
+      "segment": "closing",
+      "line": "상황에 맞는 채널 선택으로 더 스마트하고 여유로운 소통을 시작해 보세요. 지금까지 오피스 라디오였습니다.",
+      "start": 75.77000000000001,
+      "duration": 7.079999999999984
+    },
+    {
+      "speaker": "junior",
+      "segment": "closing",
+      "line": "청취자 여러분, 오늘 남은 하루도 힘내시고 내일 또 만나요!",
+      "start": 82.85,
+      "duration": 4.550000000000011
+    }
+  ],
+  "practice_line": "선배님, 지금 1분 괜찮으실까요?",
+  "sources": [
+    "[팀장] 스마트워크팀장"
+  ],
+  "safety_flag": false,
+  "totalDuration": 87.4,
+  "audioUrl": "/radio/episodes/post-comm-channel-42a7b77b2d/episode.wav",
+  "hasAudio": true,
+  "alignMethod": "speaker",
+  "voiceModel": "gemini-3.8-flash-lite-tts",
+  "createdAt": "2026-10-15T01:07:21.501Z"
+}

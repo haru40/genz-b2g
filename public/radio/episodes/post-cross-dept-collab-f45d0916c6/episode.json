@@ -1,0 +1,97 @@
+{
+  "id": "post-cross-dept-collab-f45d0916c6",
+  "postId": "post-cross-dept-collab",
+  "postTitle": "다른 부서 선배님께 데이터 요청할 때 굽신거려야 하나요? 🤝",
+  "title": "다른 부서 협업 요청 톤앤매너",
+  "lines": [
+    {
+      "speaker": "senior",
+      "segment": "opening",
+      "line": "지친 직장인들의 마음을 토닥여주는 오피스 라디오, 오늘 하루도 시작합니다.",
+      "start": 0,
+      "duration": 5.74
+    },
+    {
+      "speaker": "junior",
+      "segment": "opening",
+      "line": "안녕하세요, 입사 3개월 차 신입 DJ 새봄입니다. 오늘은 다른 부서에 리소스 요청할 때마다 주눅이 든다는 사연을 준비했어요.",
+      "start": 5.74,
+      "duration": 9.78
+    },
+    {
+      "speaker": "junior",
+      "segment": "story",
+      "line": "신규 프로젝트 때문에 디자인팀과 개발팀에 리소스 요청 메일을 써야 합니다. 제 연차가 제일 낮아서 부탁하기 너무 주눅 들고 바쁘신데 싫어하실까 봐 메일 쓰다 지우기를 반복하고 있어요. 다른 부서와 협력 요청할 때 동료로서 존중하면서도 당당하게 협업하는 톤앤매너가 정말 궁금합니다.",
+      "start": 15.52,
+      "duration": 20.76
+    },
+    {
+      "speaker": "senior",
+      "segment": "talk",
+      "line": "사연자분이 '다른 부서와 협력 요청할 때 동료로서 존중하면서도 당당하게 협업하는 톤앤매너'를 고민하셨네요. 신입 때 다들 한 번쯤 겪는 마음이지만 비굴해질 필요는 전혀 없답니다.",
+      "start": 36.28,
+      "duration": 13.64
+    },
+    {
+      "speaker": "junior",
+      "segment": "talk",
+      "line": "맞아요, 메일 보내기 전에 창을 열었다 닫았다 하는 제 모습을 보는 것 같아요. 어떻게 하면 당당하면서도 예의 있게 보낼 수 있을까요?",
+      "start": 49.92,
+      "duration": 9.71
+    },
+    {
+      "speaker": "senior",
+      "segment": "tip",
+      "line": "플랫폼PM팀장님이 주신 조언을 참고해 보세요. 협업 요청의 핵심 3요소는 목적 배경과 요청 기한, 그리고 산출물 상세 규격이라고 합니다.",
+      "caption": "협업 요청 핵심 3요소",
+      "basis": "[팀장] 플랫폼PM팀장",
+      "start": 59.63,
+      "duration": 10.90999999999999
+    },
+    {
+      "speaker": "junior",
+      "segment": "tip",
+      "line": "개인 부탁이 아니라 회사 프로젝트를 위한 상호 협력이라는 점을 기억하면 되겠네요!",
+      "caption": "회사 프로젝트를 위한 협력",
+      "basis": "[팀장] 플랫폼PM팀장",
+      "start": 70.53999999999999,
+      "duration": 5.75
+    },
+    {
+      "speaker": "senior",
+      "segment": "tip",
+      "line": "맞습니다. 상대방 일정을 배려하는 문장을 더하면 가장 프로다워 보여요.",
+      "caption": "상대방 일정 배려하기",
+      "basis": "[팀장] 플랫폼PM팀장",
+      "start": 76.28999999999999,
+      "duration": 5.52000000000001
+    },
+    {
+      "speaker": "junior",
+      "segment": "practice",
+      "line": "함께 따라 해 볼까요? 'OO 프로젝트 릴리즈를 위해 데이터가 필요하여 요청드립니다. 혹시 이번 주 목요일 3시까지 회신 가능하신 일정일까요?'",
+      "caption": "당당하고 정중한 협업 요청 연습",
+      "basis": "[팀장] 플랫폼PM팀장의 조언 문구",
+      "start": 81.81,
+      "duration": 10.710000000000008
+    },
+    {
+      "speaker": "senior",
+      "segment": "closing",
+      "line": "일의 목적을 명확히 전하면 누구나 기꺼이 도아줄 거예요. 오늘 하루도 당당하게 일하는 여러분을 응원합니다.",
+      "start": 92.52000000000001,
+      "duration": 7.719999999999985
+    }
+  ],
+  "practice_line": "OO 프로젝트 릴리즈를 위해 데이터가 필요하여 요청드립니다. 혹시 이번 주 목요일 3시까지 회신 가능하신 일정일까요?",
+  "sources": [
+    "[팀장] 플랫폼PM팀장"
+  ],
+  "safety_flag": false,
+  "totalDuration": 100.24,
+  "audioUrl": "/radio/episodes/post-cross-dept-collab-f45d0916c6/episode.wav",
+  "hasAudio": true,
+  "alignMethod": "speaker",
+  "voiceModel": "gemini-3.1-flash-tts-preview",
+  "createdAt": "2026-10-15T01:09:22.637Z"
+}
