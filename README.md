@@ -126,30 +126,16 @@ sequenceDiagram
 
 > 익명형은 식별번호 · PIN 단계 없이 **코드 → 공유 범위 확인 → 학습**이며, 기관에는 집계만 제공됩니다.
 
-**기관 관리자** — 기수 준비부터 보고까지
-
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#f3effe", "primaryBorderColor": "#d6c8fb", "primaryTextColor": "#4c1d95", "lineColor": "#8b5cf6", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#faf8ff", "clusterBorder": "#e9e3fd", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
-flowchart LR
-  A["기수 만들기<br/>이름 · 기간 · 참여 방식"] --> B["이수 기준 설정<br/>카드뉴스 · 퀴즈 1·2차 · AI 팀장 · 체크리스트"]
-  B --> C["명단 등록<br/>식별번호만 · PIN 자동 생성 · 1회 배부"]
-  C --> D["참여 코드 발급<br/>링크 · QR"]
-  D --> E["교육현황 확인<br/>미이수 · 항목별 충족률"]
-  E --> F["교육생 상세<br/>필요 시 수동 이수 인정 (사유 · 감사 로그)"]
-  F --> G["교육 성과 보고서<br/>CSV"]
-```
-
 ### 권한 설계
 
-| 기능 | 👁 기관 열람자 | ✏️ 기관 관리자 | 🛡 플랫폼 운영자 |
+| 기능 | 기관 열람자 | 기관 관리자 | 플랫폼 운영자 |
 | :-- | :-: | :-: | :-: |
-| 교육현황 · 교육 성과 보고서(CSV) | ● | ● | ● |
-| 교육과정 · 참여 코드 · 교육생 | 조회만 | ● | ● |
-| 코드 발급 · 명단 · PIN · 수동 이수 인정 | — | ● | ● |
-| 교육 취소(예정 기수) · 조기 종료(진행 기수) | — | ● | ● |
-| 담당자 관리 · 감사 로그 | — | ● 자기 기관 | ● 전체 |
-| 기관 정보 (개설 · 수정) | 조회만 | 조회만 | ● |
-| **퀴즈 답 · AI 대화 원문 · SOS 상담** | **누구도 볼 수 없음** | | |
+| 교육현황 · 성과 보고서 | 조회 | 조회 | 조회 |
+| 교육과정 · 교육생 관리 | 조회 | 관리 | 관리 |
+| 참여 코드 · PIN 발급 | — | 관리 | 관리 |
+| 수동 이수 인정 | — | 가능 | 가능 |
+| 담당자 관리 · 감사 로그 | — | 소속 기관 | 전체 기관 |
+| 기관 정보 | 조회 | 조회 | 관리 |
 
 - 권한이 없는 메뉴 · 버튼은 **숨기고**, 상태 때문에 못 하는 작업은 **비활성 + 이유 툴팁**
 - 권한 없는 주소로 직접 들어오면 403 (기관 존재 여부도 노출하지 않음)
