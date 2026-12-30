@@ -244,18 +244,17 @@ genz-b2g/
 └── README_B2C.md             원래 팀 프로젝트(B2C) 소개
 ```
 
-### 기획 문서
+### 📁 상세 기획 산출물
 
-| 문서 | 내용 |
+| 기획 문서 | 주요 내용 |
 | :-- | :-- |
-| [README.md (기획)](docs/b2g/README.md) | 확정 정책 · 기존 구현 분석 · **의사결정 기록 18건** |
-| [10-ia-flows.md](docs/b2g/10-ia-flows.md) | IA · 학습자 / 관리자 User Flow |
-| [20-functional-spec.md](docs/b2g/20-functional-spec.md) | 기능정의서 · 권한 매트릭스 · 화면별 요구사항 |
-| [30-data-kpi.md](docs/b2g/30-data-kpi.md) | ERD · PIN · 보존 처리 · KPI 산출 기준 |
-| [40-qa.md](docs/b2g/40-qa.md) | QA 시나리오 · 프로토타입 검증 결과 |
-| [50-exceptions.md](docs/b2g/50-exceptions.md) | 예외 처리 · 안내 문구 |
-| [60-admin-wireframe.md](docs/b2g/60-admin-wireframe.md) | 관리자 화면설계 (22개 화면) |
-| [70-portfolio-screens.md](docs/b2g/70-portfolio-screens.md) | 핵심 화면 명세 |
+| [서비스 기획 및 정책 정의서](docs/b2g/README.md) | 서비스 범위, 운영 정책, 의사결정 기록 |
+| [IA 및 User Flow](docs/b2g/10-ia-flows.md) | 정보 구조 및 사용자별 이용 흐름 |
+| [기능명세서](docs/b2g/20-functional-spec.md) | 기능별 요구사항 및 권한 매트릭스 |
+| [데이터 및 KPI 정의서](docs/b2g/30-data-kpi.md) | ERD, 데이터 정의, 성과 지표 산출 기준 |
+| [관리자 화면설계서](docs/b2g/60-admin-wireframe.md) | 관리자 화면 22종의 구성 및 동작 정의 |
+| [예외 처리 정의서](docs/b2g/50-exceptions.md) | 상황별 예외 처리 및 안내 문구 |
+| [QA 테스트 문서](docs/b2g/40-qa.md) | 테스트 시나리오 및 검증 결과 |
 
 ### 실행 방법
 
