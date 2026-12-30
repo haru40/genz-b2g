@@ -88,6 +88,8 @@
 
 ### 핵심 기능
 
+<img src="docs/readme/feature-flow.png" alt="교육 개설 → 교육생 관리 → 성과 확인 → 결과 보고" width="928">
+
 <table>
 <tr align="center">
 <th width="25%">🚪 진입</th><th width="25%">🎓 교육생 참여</th><th width="25%">📊 교육 현황</th><th width="25%">🛡️ 관리 · 권한</th>
