@@ -91,20 +91,13 @@
 <img src="docs/readme/feature-flow.png" alt="교육 개설 → 교육생 관리 → 성과 확인 → 결과 보고" width="928">
 
 <table>
-<tr align="center">
-<th width="25%">🚪 진입</th><th width="25%">🎓 교육생 참여</th><th width="25%">📊 교육 현황</th><th width="25%">🛡️ 관리 · 권한</th>
+<tr valign="top">
+<td width="50%"><img src="docs/readme/feat-1-course.png" alt="교육과정 개설 화면: 새 기수 이수 기준 설정"><h3>교육과정 운영</h3>교육 일정 및 이수 기준 설정</td>
+<td width="50%"><img src="docs/readme/feat-2-trainees.png" alt="교육생 명단 관리 화면"><h3>교육생 관리</h3>교육생 명단 등록 및 참여 코드·PIN 발급</td>
 </tr>
 <tr valign="top">
-<td><img src="docs/b2g/images/01-first-screen.png" alt="첫 화면 통합 진입"><br><b>첫 화면 통합 진입</b><br><sub>바로 들어가기 · 교육 코드 · 관리자 모드</sub></td>
-<td><img src="docs/b2g/images/02-join-code.png" alt="교육 코드 입력 패널"><br><b>교육 코드로 참여</b><br><sub>페이지 이동 없는 가운데 패널</sub></td>
-<td><img src="docs/b2g/images/10-dashboard.png" alt="교육현황 대시보드"><br><b>교육현황 대시보드</b><br><sub>이수 현황과 학습 성취도 분리</sub></td>
-<td><img src="docs/b2g/images/16-role-proxy.png" alt="운영자 대리 조회 배너"><br><b>3종 관리자 권한</b><br><sub>운영자가 기관 화면을 보면 노란 배너</sub></td>
-</tr>
-<tr valign="top">
-<td><img src="docs/b2g/images/04-admin-login.png" alt="관리자 로그인 패널"><br><b>관리자 로그인</b><br><sub>같은 첫 화면에서 · 2단계 인증</sub></td>
-<td><img src="docs/b2g/images/03-join-consent.png" alt="공유 범위 확인"><br><b>공유 범위 확인</b><br><sub>기관이 보는 것 / 보지 않는 것</sub></td>
-<td><img src="docs/b2g/images/11-rules.png" alt="이수 기준 설정"><br><b>이수 기준 설정</b><br><sub>AI 평가가 실패해도 학습 완료면 이수</sub></td>
-<td><img src="docs/b2g/images/13-pin-once.png" alt="PIN 1회 표시"><br><b>명단 · PIN 1회 배부</b><br><sub>원문 저장 안 함 · 다시 볼 수 없음</sub></td>
+<td width="50%"><img src="docs/readme/feat-3-dashboard.png" alt="교육현황 대시보드 화면"><h3>학습 현황 및 성과 관리</h3>참여율·이수율·학습 성취도 모니터링</td>
+<td width="50%"><img src="docs/readme/feat-4-reports.png" alt="교육 성과 보고서 화면"><h3>교육 결과 보고</h3>교육 결과 집계 및 CSV 보고서 제공</td>
 </tr>
 </table>
 
