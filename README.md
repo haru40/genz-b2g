@@ -41,7 +41,9 @@
 </tr>
 </table>
 
-### 작동 구조
+### 프로토타입 구현 구조
+
+기존 B2C 서비스 및 운영 DB와 분리된 가상 데이터 환경에서 기관 교육 참여와 관리자 기능을 구현했습니다.
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#f3effe", "primaryBorderColor": "#d6c8fb", "primaryTextColor": "#4c1d95", "lineColor": "#8b5cf6", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#faf8ff", "clusterBorder": "#e9e3fd", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
