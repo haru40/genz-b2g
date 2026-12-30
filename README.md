@@ -6,7 +6,7 @@
 
 <br>
 
-<img src="docs/readme/b2c-b2g.png" alt="B2C 공통 직장생활 학습 → B2G 기관용 교육 관리" width="572">
+<img src="docs/readme/b2c-to-b2g.png" alt="B2C 공통 직장생활 학습 → B2G 기관용 교육 관리" width="572">
 
 </div>
 
