@@ -106,7 +106,7 @@
 **교육생 (식별형)** — 회원가입 없이 3단계
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "15px", "actorBkg": "#eef4ff", "actorBorder": "#bfd3fe", "actorTextColor": "#1d4ed8", "actorLineColor": "#cbd5e1", "signalColor": "#2563eb", "signalTextColor": "#111827", "noteBkgColor": "#f1f5f9", "noteBorderColor": "#e2e8f0", "noteTextColor": "#334155", "sequenceNumberColor": "#ffffff", "primaryColor": "#eef4ff", "primaryBorderColor": "#bfd3fe", "primaryTextColor": "#1d4ed8", "lineColor": "#2563eb"}, "sequence": {"actorMargin": 80, "messageMargin": 44, "boxMargin": 12, "noteMargin": 14, "mirrorActors": true, "actorFontSize": 15, "messageFontSize": 14, "noteFontSize": 13, "actorFontWeight": 700}}}%%
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "15px", "actorBkg": "#f3effe", "actorBorder": "#d6c8fb", "actorTextColor": "#6d28d9", "actorLineColor": "#cbd5e1", "signalColor": "#7c3aed", "signalTextColor": "#111827", "noteBkgColor": "#f1f5f9", "noteBorderColor": "#e2e8f0", "noteTextColor": "#334155", "sequenceNumberColor": "#ffffff", "primaryColor": "#f3effe", "primaryBorderColor": "#d6c8fb", "primaryTextColor": "#6d28d9", "lineColor": "#7c3aed"}, "sequence": {"actorMargin": 80, "messageMargin": 44, "boxMargin": 12, "noteMargin": 14, "mirrorActors": true, "actorFontSize": 15, "messageFontSize": 14, "noteFontSize": 13, "actorFontWeight": 700}}}%%
 sequenceDiagram
   autonumber
   actor S as 교육생
@@ -129,7 +129,7 @@ sequenceDiagram
 **기관 관리자** — 기수 준비부터 보고까지
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#eef4ff", "primaryBorderColor": "#bfd3fe", "primaryTextColor": "#1e3a8a", "lineColor": "#64748b", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#f8fafc", "clusterBorder": "#e2e8f0", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#f3effe", "primaryBorderColor": "#d6c8fb", "primaryTextColor": "#4c1d95", "lineColor": "#8b5cf6", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#faf8ff", "clusterBorder": "#e9e3fd", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
 flowchart LR
   A["기수 만들기<br/>이름 · 기간 · 참여 방식"] --> B["이수 기준 설정<br/>카드뉴스 · 퀴즈 1·2차 · AI 팀장 · 체크리스트"]
   B --> C["명단 등록<br/>식별번호만 · PIN 자동 생성 · 1회 배부"]
@@ -208,7 +208,7 @@ flowchart LR
 ### 프로토타입 작동 구조
 
 ```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#eef4ff", "primaryBorderColor": "#bfd3fe", "primaryTextColor": "#1e3a8a", "lineColor": "#64748b", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#f8fafc", "clusterBorder": "#e2e8f0", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#f3effe", "primaryBorderColor": "#d6c8fb", "primaryTextColor": "#4c1d95", "lineColor": "#8b5cf6", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#faf8ff", "clusterBorder": "#e9e3fd", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
 flowchart LR
   subgraph B["브라우저"]
     I["첫 화면<br/>public/intro<br/>entry.js"]
