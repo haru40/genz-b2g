@@ -9,7 +9,7 @@ const fs = require('fs');
 const path = require('path');
 
 const PROTO = process.argv[2] || 'http://localhost:3100';
-const ORIG_DIR = process.argv[3] || 'E:\\haru\\zenz\\genz-project\\public';
+const ORIG_DIR = process.argv[3] || path.resolve(__dirname, '..', '..', 'genz-project', 'public');
 const OUT = process.argv[4] || __dirname;
 const EDGE = 'C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe';
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.jpg': 'image/jpeg', '.svg': 'image/svg+xml', '.woff2': 'font/woff2', '.json': 'application/json', '.webp': 'image/webp' };

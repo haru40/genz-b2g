@@ -2,8 +2,8 @@
 
 > 상태: **정책 확정본 v6** (2026-11-27 · v5에 기수 상태(취소·조기 종료)와 기관 정보 수정 정책 추가, §9 #13·#14) + **화면 확정 (2026-12-10, §9 #15~#18 — 정책 변경 없음)** · 운영 코드·운영 DB 변경 없음
 > 프로토타입: 가상 데이터 기반 관리자·참여 화면 구현 완료, **2026-12-11 개발 종료** (최종 검수·검증 결과 [40-qa.md §10](40-qa.md)). 실제 DB 연동 · 사용자 테스트 · GitHub 업로드는 진행하지 않음
-> 다음 단계: 포트폴리오 (`PORTFOLIO.md`, 핵심 화면 기준 [70-portfolio-screens.md](70-portfolio-screens.md))
-> 기존 B2C 개선 사항은 B2G와 분리해 [docs/b2c-backlog.md](../b2c-backlog.md)에서 관리한다.
+> 핵심 화면 기준: [70-portfolio-screens.md](70-portfolio-screens.md)
+> 기존 B2C 개선 사항은 B2G와 분리해 별도로 관리한다.
 
 | 문서 | 내용 |
 | --- | --- |
@@ -229,7 +229,7 @@
 | **B** | **저장하지 않는 모드로 제공** | **채택** |
 | C | 비활성화 | 미채택 |
 
-위기 상황 안내는 별도 안전 정책으로 검토한다 (B2C SOS와 함께, [b2c-backlog.md](../b2c-backlog.md) BL-02).
+위기 상황 안내는 별도 안전 정책으로 검토한다 (B2C SOS와 함께, 기존 서비스 개선 과제로 별도 관리).
 
 **운영 DB 확인용 조회** (읽기 전용 — 담당자가 Supabase SQL 편집기에서 실행)
 
@@ -247,7 +247,7 @@ select tablename, policyname, cmd, roles, qual, with_check
 from pg_policies where tablename in ('sos_sessions','sos_messages','community_posts','radio_contents');
 ```
 
-**B2G와 별개로 기존 B2C에서 발견한 위험** → [docs/b2c-backlog.md](../b2c-backlog.md) (기존 서비스 개선 백로그, B2G 일정과 분리)
+**B2G와 별개로 기존 B2C에서 발견한 위험**은 기존 서비스 개선 과제로 별도 관리한다 (B2G 일정과 분리).
 
 ---
 

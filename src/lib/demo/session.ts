@@ -1,6 +1,6 @@
 // 데모 전용 로그인 상태 — 브라우저 탭의 sessionStorage 에만 저장한다.
 // 실제 서비스에서는 이 파일을 쓰지 않는다: Supabase Auth(초대 + MFA) 세션을 서버(proxy.ts·서버 함수)에서 검증하고,
-// 권한은 DB 함수(org_role)로 판정한다. 화면에서 숨기는 것은 편의일 뿐 보안 경계가 아니다. (PROTOTYPE.md 참고)
+// 권한은 DB 함수(org_role)로 판정한다. 화면에서 숨기는 것은 편의일 뿐 보안 경계가 아니다. (docs/b2g/20-functional-spec.md 참고)
 
 import { ACCOUNTS, createSeed, DEMO_MFA_CODE, DEMO_PASSWORD, type DemoAccount, type DemoStore, type Role } from './data';
 

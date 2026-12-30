@@ -1,5 +1,6 @@
 from pathlib import Path
 import shutil
+import sys
 
 root = Path(__file__).resolve().parents[1]
 assets = root / 'public/calendar/assets'
@@ -20,5 +21,9 @@ drawings = {
 for name, drawing in drawings.items():
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 125"><ellipse cx="80" cy="71" rx="65" ry="47" fill="{ "#ffe4a9" if name == "night" else "#e8f0df" if name == "break" else "#ffe1d9" }" opacity=".75"/><g stroke="#263b50" stroke-width="2.5" stroke-linejoin="round">{drawing}</g><path d="M124 12L131 3M137 24L149 20" stroke="#f1b94e" stroke-width="4" stroke-linecap="round"/></svg>'
     (assets / f'{name}.svg').write_text(svg, encoding='utf-8')
-source = next(Path('C:/Users/504-10/Desktop').glob('*2026*.pdf'))
+# 사용: python scripts/calendar-assets.py <원본 PDF 폴더>  (폴더를 주지 않으면 PDF 복사는 건너뜀)
+pdf_dir = Path(sys.argv[1]) if len(sys.argv) > 1 else None
+if pdf_dir is None:
+    sys.exit(0)
+source = next(pdf_dir.glob('*2026*.pdf'))
 shutil.copyfile(source, root / 'public/calendar/source.pdf')

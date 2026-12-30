@@ -241,7 +241,6 @@ genz-b2g/
 │   │   └── admin/            콘솔 레이아웃 · 메뉴 · 공통 UI · 코드 · 명단 · 이수 기준 편집
 │   └── lib/demo/             가상 데이터 · 상태 판정 · 이수 판정 · CSV · 패널 모드
 ├── scripts/b2g-*.cjs         화면 흐름 자동 점검
-├── PORTFOLIO.md              문제 해결 사례 정리
 └── README_B2C.md             원래 팀 프로젝트(B2C) 소개
 ```
 
@@ -257,7 +256,6 @@ genz-b2g/
 | [50-exceptions.md](docs/b2g/50-exceptions.md) | 예외 처리 · 안내 문구 |
 | [60-admin-wireframe.md](docs/b2g/60-admin-wireframe.md) | 관리자 화면설계 (22개 화면) |
 | [70-portfolio-screens.md](docs/b2g/70-portfolio-screens.md) | 핵심 화면 명세 |
-| [PORTFOLIO.md](PORTFOLIO.md) | 문제 발견 → 원인 → 대안 → 결정 → 결과 사례 |
 
 ### 실행 방법
 

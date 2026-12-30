@@ -51,3 +51,8 @@ __pycache__/
 # Keep unrelated learning and handoff work local on this branch
 /public/learning/
 /team-handoff/
+
+# AI 작업 도구 안내 파일 · 로컬 배포 설정 (공개 저장소 제외)
+/AGENTS.md
+/CLAUDE.md
+.vercelignore

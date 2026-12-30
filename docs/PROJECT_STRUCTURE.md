@@ -31,7 +31,7 @@ Next.js(App Router) 프로젝트라서 폴더 위치가 곧 주소입니다. `sr
 | **Project Config · 프로젝트 설정** | `.env.local` | 환경변수 (OpenAI 키 · Supabase 주소 · 서버 키) — 깃에 올리지 않음 |
 | | `package.json`, `package-lock.json` | 프로젝트 설정 · 라이브러리 |
 | | `next.config.ts`, `tsconfig.json`, `eslint.config.mjs`, `postcss.config.mjs` | Next · TypeScript · 린트 · CSS 설정 |
-| | `README.md`, `AGENTS.md`, `CLAUDE.md`, `AI_SIMULATION.md` | 프로젝트 안내 |
+| | `README.md`, `README_B2C.md`, `AI_SIMULATION.md` | 프로젝트 안내 |
 
 ## book-library 예시와 비교
 
