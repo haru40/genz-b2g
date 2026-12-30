@@ -41,7 +41,7 @@
 </tr>
 </table>
 
-### 프로토타입 작동 구조
+### 작동 구조
 
 ```mermaid
 %%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#f3effe", "primaryBorderColor": "#d6c8fb", "primaryTextColor": "#4c1d95", "lineColor": "#8b5cf6", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#faf8ff", "clusterBorder": "#e9e3fd", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
@@ -61,9 +61,6 @@ flowchart LR
   L["src/lib/demo<br/>data · session · csv · embed"] -.-> J
   L -.-> A
 ```
-
-- 실제 DB · 서버 없이 **가상 데이터**로 화면 흐름 · 권한 · 상태 판정 · CSV 형식을 검증하는 프로토타입입니다.
-- 운영 중인 B2C 서비스 · DB에는 연결하지 않습니다 (실행 시 접속 불가 더미 주소만 사용).
 
 <br>
 
