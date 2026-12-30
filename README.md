@@ -6,7 +6,7 @@
 
 <br>
 
-<img src="docs/readme/b2c-to-b2g.png" alt="B2C 공통 직장생활 학습 → B2G 기관용 교육 관리" width="572">
+<img src="docs/readme/b2c-to-b2g-v2.png" alt="기존 서비스 B2C(개인 학습 · 실무 상황 연습) → 확장 서비스 B2G(기관 교육 운영 · 학습 성과 관리)" width="612">
 
 </div>
 
