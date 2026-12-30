@@ -106,21 +106,22 @@
 **교육생 (식별형)** — 회원가입 없이 3단계
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "15px", "actorBkg": "#eef4ff", "actorBorder": "#bfd3fe", "actorTextColor": "#1d4ed8", "actorLineColor": "#cbd5e1", "signalColor": "#2563eb", "signalTextColor": "#111827", "noteBkgColor": "#f1f5f9", "noteBorderColor": "#e2e8f0", "noteTextColor": "#334155", "sequenceNumberColor": "#ffffff", "primaryColor": "#eef4ff", "primaryBorderColor": "#bfd3fe", "primaryTextColor": "#1d4ed8", "lineColor": "#2563eb"}, "sequence": {"actorMargin": 80, "messageMargin": 44, "boxMargin": 12, "noteMargin": 14, "mirrorActors": true, "actorFontSize": 15, "messageFontSize": 14, "noteFontSize": 13, "actorFontWeight": 700}}}%%
 sequenceDiagram
   autonumber
   actor S as 교육생
-  participant M as 첫 화면 패널
+  participant M as 첫 화면
   participant J as 참여 화면
   participant O as 기관 학습 공간
   S->>M: 교육 코드로 참여
-  M->>J: 교육 코드 입력 (K7QM-4XRT)
-  J-->>S: 기관 · 기수 확인
-  S->>J: 식별번호 + PIN
-  Note over J: 5회 실패 → 15분 잠금<br/>분실 → 관리자 재발급
-  J-->>S: 공유 범위 안내 (기관이 보는 것 / 보지 않는 것)
-  S->>J: 확인 · 시작하기
-  J->>O: 입장 (개인 학습 기록과 분리)
-  O-->>S: 학습 활동이 교육생별 이수 판정에 반영
+  M->>J: 교육 코드 입력
+  J-->>S: 기관 및 교육과정 확인
+  S->>J: 식별번호 · PIN 입력
+  Note over J: 인증 예외 처리<br/>5회 실패 시 15분 잠금 · 분실 시 재발급
+  J-->>S: 학습 정보 공유 범위 안내
+  S->>J: 동의 및 학습 시작
+  J->>O: 기관 학습 공간 입장
+  O-->>S: 개인별 학습 기록 및 이수 반영
 ```
 
 > 익명형은 식별번호 · PIN 단계 없이 **코드 → 공유 범위 확인 → 학습**이며, 기관에는 집계만 제공됩니다.
@@ -128,6 +129,7 @@ sequenceDiagram
 **기관 관리자** — 기수 준비부터 보고까지
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#eef4ff", "primaryBorderColor": "#bfd3fe", "primaryTextColor": "#1e3a8a", "lineColor": "#64748b", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#f8fafc", "clusterBorder": "#e2e8f0", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
 flowchart LR
   A["기수 만들기<br/>이름 · 기간 · 참여 방식"] --> B["이수 기준 설정<br/>카드뉴스 · 퀴즈 1·2차 · AI 팀장 · 체크리스트"]
   B --> C["명단 등록<br/>식별번호만 · PIN 자동 생성 · 1회 배부"]
@@ -206,6 +208,7 @@ flowchart LR
 ### 프로토타입 작동 구조
 
 ```mermaid
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#eef4ff", "primaryBorderColor": "#bfd3fe", "primaryTextColor": "#1e3a8a", "lineColor": "#64748b", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#f8fafc", "clusterBorder": "#e2e8f0", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
 flowchart LR
   subgraph B["브라우저"]
     I["첫 화면<br/>public/intro<br/>entry.js"]
