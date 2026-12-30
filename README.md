@@ -1,12 +1,10 @@
 <div align="center">
 
-**젠지표류기 B2G 확장** · 개인 프로젝트 · 서비스 기획 · 2026.11.25 – 12.11
-
-`가상 데이터 프로토타입` `실제 기관 도입 전 단계` `기존 B2C 서비스 변경 없음`
-
-<br>
+2026.11.25 – 12.11 · 개인 프로젝트 · 서비스 확장 기획
 
 <img src="docs/readme/b2c-to-b2g-v2.png" alt="기존 서비스 B2C(개인 학습 · 실무 상황 연습) → 확장 서비스 B2G(기관 교육 운영 · 학습 성과 관리)" width="612">
+
+[`관리자 콘솔 보기 ↗`](https://genz-b2g-demo.vercel.app/admin/login) &nbsp; [`상세 기획서 보기 ↗`](docs/b2g/README.md)
 
 </div>
 
