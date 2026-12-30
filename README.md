@@ -8,7 +8,7 @@
 
 <img src="docs/readme/b2c-to-b2g-v2.png" alt="기존 서비스 B2C(개인 학습 · 실무 상황 연습) → 확장 서비스 B2G(기관 교육 운영 · 학습 성과 관리)" width="612">
 
-[`관리자 콘솔 보기 ↗`](https://genz-b2g-demo.vercel.app/admin/login) &nbsp; [`상세 기획서 보기 ↗`](#-상세-기획-문서-및-실행-방법)
+[`관리자 콘솔 보기 ↗`](https://genz-b2g-demo.vercel.app/admin/login) &nbsp; [`상세 기획서 보기 ↗`](#-상세-기획-문서)
 
 가상 데이터 기반 프로토타입 · 실제 기관 도입 전 단계
 </div>
@@ -22,7 +22,7 @@
 3. [문제 정의 및 해결 방안](#-문제-정의-및-해결-방안)
 4. [서비스 설계](#-서비스-설계)
 5. [검증 결과 및 향후 과제](#-검증-결과-및-향후-과제)
-6. [상세 기획 문서 및 실행 방법](#-상세-기획-문서-및-실행-방법)
+6. [상세 기획 문서](#-상세-기획-문서)
 
 ---
 
@@ -218,30 +218,22 @@ sequenceDiagram
 
 ---
 
-## 📚 상세 기획 문서 및 실행 방법
+## 📚 상세 기획 문서
 
 ### 프로젝트 구조
 
-B2G 확장에서 추가 · 변경한 부분만 표시했습니다.
-
 ```text
 genz-b2g/
-├── docs/b2g/                 기획 문서 8종 (정책 · IA · 기능정의 · KPI · QA · 예외 · 화면설계)
-│   └── images/               README 화면 캡처
-├── public/intro/
-│   └── js/entry.js           첫 화면 통합 진입 · 가운데 패널
+├── docs/b2g/          # B2G 기획 산출물
+├── public/intro/      # 통합 진입 화면
 ├── src/
 │   ├── app/
-│   │   ├── join/             교육생 참여 (코드 · 식별번호 · PIN · 공유 범위)
-│   │   └── admin/
-│   │       ├── login/        관리자 로그인 (2단계 인증 · 패널 모드)
-│   │       └── (console)/    교육현황 · 교육과정 관리 · 보고서 · 담당자 · 기관 설정 · 플랫폼
-│   ├── components/
-│   │   ├── join/             참여 흐름 화면
-│   │   └── admin/            콘솔 레이아웃 · 메뉴 · 공통 UI · 코드 · 명단 · 이수 기준 편집
-│   └── lib/demo/             가상 데이터 · 상태 판정 · 이수 판정 · CSV · 패널 모드
-├── scripts/b2g-*.cjs         화면 흐름 자동 점검
-└── README_B2C.md             원래 팀 프로젝트(B2C) 소개
+│   │   ├── join/      # 교육생 참여
+│   │   └── admin/     # 관리자 로그인 및 콘솔
+│   ├── components/    # 화면 및 공통 UI
+│   └── lib/demo/      # 가상 데이터 및 운영 정책
+├── scripts/           # 자동화 테스트
+└── README.md          # 프로젝트 소개
 ```
 
 ### 📁 상세 기획 산출물
@@ -255,32 +247,3 @@ genz-b2g/
 | [관리자 화면설계서](docs/b2g/60-admin-wireframe.md) | 관리자 화면 22종의 구성 및 동작 정의 |
 | [예외 처리 정의서](docs/b2g/50-exceptions.md) | 상황별 예외 처리 및 안내 문구 |
 | [QA 테스트 문서](docs/b2g/40-qa.md) | 테스트 시나리오 및 검증 결과 |
-
-### 실행 방법
-
-```bash
-npm install
-
-# 실제 DB에 연결되지 않도록 접속 불가 더미 값만 넣습니다 (.env.local 을 만들지 않습니다)
-export NEXT_PUBLIC_SUPABASE_URL=http://127.0.0.1:59999
-export NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=dummy-local-key
-npm run build
-npx next start -p 3000
-```
-
-| 화면 | 주소 · 데모 계정 (모두 가상) |
-| :-- | :-- |
-| 첫 화면 (통합 진입) | http://localhost:3000/ |
-| 관리자 | `admin@garam.example` · `viewer@garam.example` · `ops@genz-demo.example` / 비밀번호 `demo1234` / 인증 코드 `123456` |
-| 교육생 (식별형) | 코드 `K7QM-4XRT` → 식별번호 `GR27-0012` · PIN `482913` |
-| 교육생 (익명형) | 코드 `H3PN-6KWD` |
-
----
-
-<div align="center">
-
-**🏝️ 원래 서비스: [젠지표류기 (B2C 팀 프로젝트)](README_B2C.md)**
-
-<sub>개인 프로젝트 · 현정현 · 2026</sub>
-
-</div>
