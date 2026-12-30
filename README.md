@@ -30,8 +30,14 @@
 
 <table>
 <tr>
-<td width="55%"><img src="docs/b2g/images/01-first-screen.png" alt="첫 화면: 교육 코드로 참여, 바로 들어가기, 관리자 모드"></td>
-<td>
+<td width="50%"><img src="docs/b2g/images/02-join-code.png" alt="교육생 참여 화면: 교육 담당자에게 받은 참여 코드 입력"></td>
+<td width="50%"><img src="docs/b2g/images/04-admin-login.png" alt="관리자 로그인 화면: 기관 담당자 이메일 · 비밀번호 입력"></td>
+</tr>
+<tr>
+<td align="center"><b>교육생 참여 화면</b><br>별도 회원가입 없이 기관 교육 참여</td>
+<td align="center"><b>관리자 로그인 화면</b><br>역할별 권한에 따른 교육 관리</td>
+</tr>
+</table>
 
 **대상**<br>지자체 청년센터 · 공공기관 · 기업의 신입 교육 담당자와 교육생 *(가정)*
 
@@ -43,10 +49,6 @@
 `플랫폼 운영자` `기관 관리자` `기관 열람자`
 
 **흐름**<br>첫 화면 하나에서 일반 사용자 · 교육생 · 관리자가 모두 진입
-
-</td>
-</tr>
-</table>
 
 > [!NOTE]
 > **🔓 회원가입은 여전히 없습니다.**<br>
