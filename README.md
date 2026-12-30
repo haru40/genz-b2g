@@ -21,9 +21,8 @@
 2. [기획 배경 및 확장 전략](#-기획-배경-및-확장-전략)
 3. [문제 정의 및 해결 방안](#-문제-정의-및-해결-방안)
 4. [서비스 설계](#-서비스-설계)
-5. [프로토타입 구현](#-프로토타입-구현)
-6. [검증 결과 및 향후 과제](#-검증-결과-및-향후-과제)
-7. [상세 기획 문서 및 실행 방법](#-상세-기획-문서-및-실행-방법)
+5. [검증 결과 및 향후 과제](#-검증-결과-및-향후-과제)
+6. [상세 기획 문서 및 실행 방법](#-상세-기획-문서-및-실행-방법)
 
 <br>
 
@@ -41,6 +40,30 @@
 <td align="center"><b>관리자 로그인 화면</b><br>역할별 권한에 따른 교육 관리</td>
 </tr>
 </table>
+
+### 프로토타입 작동 구조
+
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#f3effe", "primaryBorderColor": "#d6c8fb", "primaryTextColor": "#4c1d95", "lineColor": "#8b5cf6", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#faf8ff", "clusterBorder": "#e9e3fd", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
+flowchart LR
+  subgraph B["브라우저"]
+    I["첫 화면<br/>public/intro<br/>entry.js"]
+    P["가운데 패널<br/>iframe ?embed=1"]
+    J["참여 화면<br/>/join · /join/코드"]
+    A["관리자 콘솔<br/>/admin/*"]
+    S[("가상 데이터<br/>sessionStorage")]
+  end
+  I -->|교육 코드 · 관리자 모드| P
+  P --> J
+  P -->|로그인 성공 → 전체 화면| A
+  J <--> S
+  A <--> S
+  L["src/lib/demo<br/>data · session · csv · embed"] -.-> J
+  L -.-> A
+```
+
+- 실제 DB · 서버 없이 **가상 데이터**로 화면 흐름 · 권한 · 상태 판정 · CSV 형식을 검증하는 프로토타입입니다.
+- 운영 중인 B2C 서비스 · DB에는 연결하지 않습니다 (실행 시 접속 불가 더미 주소만 사용).
 
 <br>
 
@@ -146,69 +169,6 @@ sequenceDiagram
 | 식별형은 교육생, 익명형은 참여 기기 단위 | 점수와 무관 · 수동 인정 반영 | AI 팀장 평균 점수 (평가 성공만) · 주제별 |
 
 - 5명 미만 집계는 **"표본 부족"** 으로 가리고, 개인 학습(B2C) 기록은 기관 지표에 넣지 않습니다.
-
-<br>
-
-## 🎬 프로토타입 구현
-
-### 기능 구현 화면
-
-<details open>
-<summary><b>📱 교육생 참여 (모바일)</b></summary>
-<br>
-
-| ① 교육 코드 | ② 식별번호 · PIN | ③ 공유 범위 확인 |
-| :-: | :-: | :-: |
-| <img src="docs/b2g/images/05-m-code.png" width="240" alt="교육 코드 입력"> | <img src="docs/b2g/images/06-m-identify.png" width="240" alt="식별번호와 PIN 입력"> | <img src="docs/b2g/images/07-m-consent.png" width="240" alt="공유 범위 확인"> |
-
-</details>
-
-<details open>
-<summary><b>🧑‍💼 기관 관리자</b></summary>
-<br>
-
-| 교육생 명단 | 교육생 상세 | 수동 이수 인정 | 교육 성과 보고서 |
-| :-: | :-: | :-: | :-: |
-| <img src="docs/b2g/images/12-trainees.png" alt="교육생 명단"> | <img src="docs/b2g/images/14-trainee-detail.png" alt="교육생 상세 이수 항목"> | <img src="docs/b2g/images/15-manual-approval.png" alt="수동 이수 인정 모달"> | <img src="docs/b2g/images/17-reports.png" alt="교육 성과 보고서 CSV 미리보기"> |
-| 이름 없이 식별번호로 · 남은 항목 | 항목별 충족 · AI 평가 실패도 학습 완료면 충족 | 사유 필수 · 감사 로그 | 실적 보고용 CSV |
-
-</details>
-
-<details>
-<summary><b>🏝 기존 B2C 첫 화면은 그대로 (AS-IS → TO-BE)</b></summary>
-<br>
-
-| AS-IS · 원본 B2C | TO-BE · 진입 요소만 추가 |
-| :-: | :-: |
-| <img src="docs/b2g/images/00-asis-b2c-intro.png" alt="원본 B2C 첫 화면"> | <img src="docs/b2g/images/01-first-screen.png" alt="통합 진입 첫 화면"> |
-
-스크롤 스토리 · 사무실은 원본과 픽셀 단위로 비교해 같음을 확인했습니다.
-
-</details>
-
-### 프로토타입 작동 구조
-
-```mermaid
-%%{init: {"theme": "base", "themeVariables": {"fontFamily": "-apple-system, BlinkMacSystemFont, Segoe UI, Malgun Gothic, Apple SD Gothic Neo, sans-serif", "fontSize": "14px", "primaryColor": "#f3effe", "primaryBorderColor": "#d6c8fb", "primaryTextColor": "#4c1d95", "lineColor": "#8b5cf6", "secondaryColor": "#f1f5f9", "tertiaryColor": "#f8fafc", "clusterBkg": "#faf8ff", "clusterBorder": "#e9e3fd", "edgeLabelBackground": "#ffffff"}, "flowchart": {"nodeSpacing": 40, "rankSpacing": 50, "padding": 14}}}%%
-flowchart LR
-  subgraph B["브라우저"]
-    I["첫 화면<br/>public/intro<br/>entry.js"]
-    P["가운데 패널<br/>iframe ?embed=1"]
-    J["참여 화면<br/>/join · /join/코드"]
-    A["관리자 콘솔<br/>/admin/*"]
-    S[("가상 데이터<br/>sessionStorage")]
-  end
-  I -->|교육 코드 · 관리자 모드| P
-  P --> J
-  P -->|로그인 성공 → 전체 화면| A
-  J <--> S
-  A <--> S
-  L["src/lib/demo<br/>data · session · csv · embed"] -.-> J
-  L -.-> A
-```
-
-- 실제 DB · 서버 없이 **가상 데이터**로 화면 흐름 · 권한 · 상태 판정 · CSV 형식을 검증하는 프로토타입입니다.
-- 운영 중인 B2C 서비스 · DB에는 연결하지 않습니다 (실행 시 접속 불가 더미 주소만 사용).
 
 <br>
 
